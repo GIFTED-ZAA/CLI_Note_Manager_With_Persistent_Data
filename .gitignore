@@ -1,0 +1,20 @@
+# IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Gradle
+.gradle/
+build/
+out/
+
+# Kotlin cache
+.kotlin/
+
+# Logs
+*.log
+
+# Runtime app data
+notes.json
+
